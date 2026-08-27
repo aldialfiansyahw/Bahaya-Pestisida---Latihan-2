@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Video Pembelajaran - Pencemaran Lingkungan</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f7f9;
+      color: #123;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    /* VIDEO */
+    .video-container {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 18px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+      background: #000;
+      margin-bottom: 25px;
+    }
+
+    .video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* AKSESIBILITAS */
+    .accessibility-box {
+      background: #fff7df;
+      border-radius: 18px;
+      padding: 25px 30px;
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+
+    .accessibility-box h2 {
+      margin-top: 0;
+      color: #102b45;
+      font-size: 24px;
+    }
+
+    .accessibility-box p {
+      font-size: 17px;
+      margin-bottom: 12px;
+    }
+
+    /* TOMBOL */
+    .transcript-button {
+      width: 100%;
+      border: none;
+      border-radius: 16px;
+      padding: 18px 25px;
+      background: #16805d;
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s ease;
+      margin-bottom: 25px;
+    }
+
+    .transcript-button:hover {
+      background: #116b4e;
+      transform: translateY(-1px);
+    }
+
+    /* AREA TRANSKRIP
+       SENGAJA TERSEMBUNYI SEBELUM TOMBOL DIKLIK
+    */
+    #transcriptArea {
+      display: none;
+      animation: fadeIn 0.4s ease;
+    }
+
+    /* TRANSKRIP */
+    .transcript-box {
+      background: #eef6ff;
+      border-left: 6px solid #16805d;
+      border-radius: 16px;
+      padding: 25px 30px;
+      margin-bottom: 25px;
+    }
+
+    .transcript-box h2 {
+      margin-top: 0;
+      color: #102b45;
+      font-size: 24px;
+    }
+
+    .transcript-box p {
+      font-size: 17px;
+      text-align: justify;
+    }
+
+    /* INTI PEMBELAJARAN
+       SEKARANG BERADA DI DALAM transcriptArea
+    */
+    .learning-core {
+      background: #eef6ff;
+      border-left: 6px solid #16805d;
+      border-radius: 16px;
+      padding: 25px 30px;
+      margin-top: 25px;
+      margin-bottom: 25px;
+    }
+
+    .learning-core h2 {
+      margin-top: 0;
+      color: #102b45;
+      font-size: 24px;
+    }
+
+    .learning-core p {
+      font-size: 17px;
+      text-align: justify;
+    }
+
+    .learning-core ul {
+      padding-left: 25px;
+    }
+
+    .learning-core li {
+      margin-bottom: 12px;
+      font-size: 17px;
+    }
+
+    /* LINK VIDEO */
+    .youtube-button {
+      display: inline-block;
+      text-decoration: none;
+      background: #e62117;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .youtube-button:hover {
+      background: #c91810;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 700px) {
+
+      .container {
+        padding: 12px;
+      }
+
+      .accessibility-box,
+      .transcript-box,
+      .learning-core {
+        padding: 20px;
+      }
+
+      .accessibility-box h2,
+      .transcript-box h2,
+      .learning-core h2 {
+        font-size: 21px;
+      }
+
+      .accessibility-box p,
+      .transcript-box p,
+      .learning-core p,
+      .learning-core li {
+        font-size: 16px;
+      }
+
+      .transcript-button {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- =========================
+         VIDEO PEMBELAJARAN
+    ========================== -->
+    <div class="video-container">
+      <iframe
+        src="https://www.youtube.com/embed/8XXWtLIcUpI"
+        title="Video Pembelajaran"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+
+    <!-- =========================
+         AKSESIBILITAS TUNARUNGU
+    ========================== -->
+    <div class="accessibility-box">
+
+      <h2>
+        ♿ Fitur Aksesibilitas untuk Siswa Tunarungu
+      </h2>
+
+      <p>
+        Video pembelajaran dilengkapi dengan transkrip teks untuk membantu
+        siswa tunarungu memahami informasi penting yang disampaikan dalam video.
+      </p>
+
+      <p>
+        Klik tombol
+        <strong>“♿ Tampilkan Transkrip”</strong>
+        untuk membaca informasi utama dari video dalam bentuk teks.
+      </p>
+
+    </div>
+
+
+    <!-- =========================
+         TOMBOL TRANSKRIP
+    ========================== -->
+    <button
+      id="transcriptButton"
+      class="transcript-button"
+      onclick="toggleTranscript()">
+
+      ♿ &nbsp; Tampilkan Transkrip
+
+    </button>
+
+
+    <!-- =====================================================
+         SEMUA KONTEN DI BAWAH INI TERSEMBUNYI SEBELUM DIKLIK
+         
+         TRANSKRIP
+         +
+         INTI PEMBELAJARAN
+         
+         Keduanya berada di dalam #transcriptArea
+    ====================================================== -->
+
+    <div id="transcriptArea">
+
+
+      <!-- =========================
+           TRANSKRIP VIDEO
+      ========================== -->
+      <div class="transcript-box">
+
+        <h2>
+          📝 Transkrip Video
+        </h2>
+
+        <p>
+          Pencemaran lingkungan dapat terjadi akibat masuknya zat, energi,
+          atau komponen lain ke dalam lingkungan sehingga menyebabkan
+          perubahan kualitas lingkungan. Salah satu sumber pencemaran yang
+          dapat memberikan dampak terhadap lingkungan adalah penggunaan
+          pestisida dalam kegiatan pertanian.
+        </p>
+
+        <p>
+          Pestisida digunakan untuk membantu mengendalikan hama pada tanaman
+          pertanian sehingga dapat meningkatkan produktivitas. Namun,
+          penggunaan pestisida yang tidak tepat, baik dari segi dosis,
+          frekuensi maupun cara penggunaannya, dapat menimbulkan berbagai
+          dampak negatif.
+        </p>
+
+        <p>
+          Residu pestisida dapat masuk ke tanah dan air serta menyebar ke
+          lingkungan sekitar. Pestisida juga dapat memengaruhi organisme
+          yang bukan merupakan sasaran, sehingga mengganggu keseimbangan
+          ekosistem.
+        </p>
+
+        <p>
+          Paparan pestisida pada manusia juga dapat menimbulkan gangguan
+          kesehatan. Dampaknya dapat terjadi pada kulit, mata, sistem
+          pernapasan, sistem saraf, serta organ reproduksi, terutama apabila
+          seseorang terpapar dalam jumlah atau waktu yang berlebihan.
+        </p>
+
+        <p>
+          Oleh karena itu, penggunaan pestisida harus dilakukan secara tepat
+          dan bijaksana. Petani perlu menggunakan alat pelindung diri seperti
+          pakaian pelindung, masker, kacamata pelindung, dan sarung tangan
+          ketika menggunakan pestisida.
+        </p>
+
+        <p>
+          Pengelolaan lingkungan yang baik diperlukan untuk mengurangi dampak
+          pencemaran dan menjaga keseimbangan ekosistem. Penggunaan pestisida
+          secara bijak merupakan salah satu upaya untuk menjaga produktivitas
+          pertanian sekaligus melindungi kesehatan manusia dan lingkungan.
+        </p>
+
+      </div>
+
+
+      <!-- =================================================
+           INTI PEMBELAJARAN
+
+           PENTING:
+           BAGIAN INI ADA DI DALAM #transcriptArea.
+           Jadi TIDAK AKAN TERLIHAT sebelum tombol diklik.
+      ================================================== -->
+
+      <div class="learning-core">
+
+        <h2>
+          💡 Inti Pembelajaran
+        </h2>
+
+        <p>
+          Pestisida dapat membantu meningkatkan produktivitas pertanian,
+          tetapi penggunaannya secara tidak tepat dapat menimbulkan dampak
+          negatif terhadap kesehatan manusia dan lingkungan.
+        </p>
+
+        <ul>
+
+          <li>
+            Pestisida digunakan untuk membantu mengendalikan hama pada
+            tanaman pertanian.
+          </li>
+
+          <li>
+            Paparan pestisida dapat menyebabkan gangguan kesehatan, terutama
+            pada kulit, mata, sistem saraf, pernapasan, dan organ reproduksi.
+          </li>
+
+          <li>
+            Penggunaan pestisida yang tidak tepat dapat menyebabkan
+            pencemaran lingkungan, termasuk pencemaran air.
+          </li>
+
+          <li>
+            Petani perlu menggunakan APD seperti pakaian pelindung, masker,
+            kacamata pelindung, dan sarung tangan karet untuk mengurangi
+            risiko paparan pestisida.
+          </li>
+
+          <li>
+            Penggunaan pestisida secara bijak diperlukan untuk menjaga
+            produktivitas pertanian sekaligus melindungi kesehatan manusia
+            dan keseimbangan lingkungan.
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <!-- =========================
+           LINK VIDEO
+      ========================== -->
+      <div style="text-align:center; margin-top:20px;">
+
+        <a
+          class="youtube-button"
+          href="https://www.youtube.com/watch?v=8XXWtLIcUpI"
+          target="_blank"
+          rel="noopener noreferrer">
+
+          ▶ Tonton Video di YouTube
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- =========================
+       JAVASCRIPT
+  ========================== -->
+
+  <script>
+
+    function toggleTranscript() {
+
+      const transcriptArea =
+        document.getElementById("transcriptArea");
+
+      const button =
+        document.getElementById("transcriptButton");
+
+
+      /* Jika masih tersembunyi */
+      if (
+        transcriptArea.style.display === "" ||
+        transcriptArea.style.display === "none"
+      ) {
+
+        transcriptArea.style.display = "block";
+
+        button.innerHTML =
+          "♿ &nbsp; Sembunyikan Transkrip";
+
+      }
+
+      /* Jika sudah ditampilkan */
+      else {
+
+        transcriptArea.style.display = "none";
+
+        button.innerHTML =
+          "♿ &nbsp; Tampilkan Transkrip";
+
+      }
+
+    }
+
+  </script>
+
+</body>
+</html>
